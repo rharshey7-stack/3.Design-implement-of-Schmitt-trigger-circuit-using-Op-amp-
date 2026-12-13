@@ -1,4 +1,4 @@
-# 3.Design-implement-of-Schmitt-trigger-circuit-using-Op-amp
+ # 3.Design-implement-of-Schmitt-trigger-circuit-using-Op-amp
 **Aim:**
 To design and implement Schmitt-trigger-circuit-using-Op-amp
 
@@ -40,13 +40,16 @@ R2=39 KΩ
 
 
   **CIRCUIT DIAGRAM**
+<img width="1146" height="872" alt="image" src="https://github.com/user-attachments/assets/cd51f9f9-97f9-4a17-850a-25d153723115" />
 
 
   **MODEL GRAPH:**
+<img width="1178" height="1366" alt="image" src="https://github.com/user-attachments/assets/e3a8624e-914c-4993-bbbb-c38972b80168" />
 
 
   **TABULATION:**
- 
+ <img width="1552" height="1072" alt="image" src="https://github.com/user-attachments/assets/4718a8c1-2202-46e4-a0a1-57f5a77ca048" />
+
 
 **MODEL CALCULATION:**
 
