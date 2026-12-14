@@ -39,20 +39,15 @@ R2=39 KΩ
 5.	Plot the graph & show the relationship between Input sine wave & Output
 
 
-  **CIRCUIT DIAGRAM**
+ **CIRCUIT DIAGRAM**
+<img width="1280" height="1255" alt="image" src="https://github.com/user-attachments/assets/f5c54169-2746-458a-b8d0-7fbd06b7d856" />
+ **MODEL GRAPH:**
+<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/63eca4a2-b552-495e-b2a1-2c4cf200c142" />
+**LTSPICE SIMULATION AND WAVEFORM:**
 
-
-  **MODEL GRAPH:**
-
-
-  **TABULATION:**
- 
-
-**MODEL CALCULATION:**
-
-
+<img width="352" height="240" alt="image" src="https://github.com/user-attachments/assets/d5fbe3e3-ffa7-4f98-87f5-f1e759892dbb" />
+<img width="351" height="456" alt="image" src="https://github.com/user-attachments/assets/f27693f0-75cd-4d31-9cc5-2f757a2dbc89" />
 
 **RESULT:**
 Thus a Schmitt trigger is designed and tested using op-amp IC 741.
  
-
